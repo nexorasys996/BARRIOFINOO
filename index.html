@@ -1,0 +1,438 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BARRIO FINO - Barbería profesional. Reserva tu cita y disfruta de nuestros servicios.">
+    <title>BARRIO FINO | Barbería</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div class="contenedor navegacion">
+            <a href="#inicio" class="marca">
+                <img src="img/logo.jpeg" alt="Logo BARRIO FINO">
+                <span>BARRIO <strong>FINO</strong></span>
+            </a>
+
+            <nav class="menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#barbero">Nosotros</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#reservas">Reservar</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <a href="#reservas" class="boton boton-menu">Reservar cita</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <div class="hero-fondo"></div>
+
+            <div class="contenedor hero-contenido">
+                <div class="hero-texto">
+                    <span class="etiqueta">ESTILO • CALIDAD • ACTITUD</span>
+
+                    <h1>NO ES SOLO UN CORTE, <span>ES TU ESTILO.</span></h1>
+
+                    <p>
+                        Bienvenido a BARRIO FINO, donde cada detalle cuenta.
+                        Renueva tu imagen y luce un estilo que te represente.
+                    </p>
+
+                    <div class="hero-botones">
+                        <a href="#reservas" class="boton boton-rojo">Agendar cita</a>
+                        <a href="#servicios" class="boton boton-borde">Ver servicios</a>
+                    </div>
+                </div>
+
+                <div class="hero-imagen">
+                    <img src="img/barbero.jpeg" alt="Barbero de BARRIO FINO">
+                </div>
+            </div>
+        </section>
+
+        <section class="opciones" id="opciones">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <span>BIENVENIDO A BARRIO FINO</span>
+                    <h2>¿QUÉ DESEAS HACER?</h2>
+                </div>
+
+                <div class="opciones-grid">
+                    <a href="#reservas" class="opcion-card">
+                        <div class="opcion-icono">✂</div>
+                        <h3>Agendar cita</h3>
+                        <p>Selecciona tus servicios y reserva tu horario.</p>
+                        <span>Reservar ahora →</span>
+                    </a>
+
+                    <button type="button" class="opcion-card" onclick="verUbicacion()">
+                        <div class="opcion-icono">📍</div>
+                        <h3>Ver ubicación</h3>
+                        <p>Encuentra nuestra barbería y visítanos.</p>
+                        <span>Ver ubicación →</span>
+                    </button>
+
+                    <button type="button" class="opcion-card" onclick="necesitoAyuda()">
+                        <div class="opcion-icono">💬</div>
+                        <h3>Necesito ayuda</h3>
+                        <p>Comunícate con nosotros por WhatsApp.</p>
+                        <span>Solicitar ayuda →</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="barbero seccion" id="barbero">
+            <div class="contenedor barbero-contenido">
+                <div class="barbero-foto">
+                    <img src="img/barbero.jpeg" alt="Gherald Gregory Vaca Davila">
+                    <div class="foto-marco"></div>
+                </div>
+
+                <div class="barbero-texto">
+                    <span class="etiqueta">CONOCE A TU BARBERO</span>
+                    <h2>ESTILO Y PERSONALIDAD EN CADA CORTE</h2>
+
+                    <h3>Gherald Gregory Vaca Davila</h3>
+
+                    <p>
+                        En BARRIO FINO trabajamos para ofrecerte una experiencia
+                        de calidad. Cada corte es realizado con dedicación,
+                        precisión y atención a los detalles.
+                    </p>
+
+                    <p>
+                        Nuestro objetivo es que salgas con confianza,
+                        personalidad y un estilo único.
+                    </p>
+
+                    <a href="#reservas" class="boton boton-rojo">Reserva tu experiencia</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="servicios seccion" id="servicios">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <span>NUESTROS SERVICIOS</span>
+                    <h2>ELIGE TU ESTILO</h2>
+                    <p>Calidad y cuidado en cada detalle.</p>
+                </div>
+
+                <div class="servicios-grid">
+                    <article class="servicio-card">
+                        <div class="servicio-icono">✂</div>
+                        <h3>Corte degradado</h3>
+                        <p>Un acabado moderno y definido.</p>
+                        <strong>S/ 25.00</strong>
+                    </article>
+
+                    <article class="servicio-card">
+                        <div class="servicio-icono">💈</div>
+                        <h3>Corte clásico</h3>
+                        <p>Un estilo tradicional y elegante.</p>
+                        <strong>S/ 20.00</strong>
+                    </article>
+
+                    <article class="servicio-card">
+                        <div class="servicio-icono">✦</div>
+                        <h3>Cejas</h3>
+                        <p>Perfilado y cuidado de cejas.</p>
+                        <strong>S/ 3.00</strong>
+                    </article>
+
+                    <article class="servicio-card">
+                        <div class="servicio-icono">🧔</div>
+                        <h3>Barba</h3>
+                        <p>Diseño y arreglo de barba.</p>
+                        <strong>S/ 10.00</strong>
+                    </article>
+
+                    <article class="servicio-card">
+                        <div class="servicio-icono">✧</div>
+                        <h3>Exfoliante + Black Mask</h3>
+                        <p>Limpieza y cuidado facial.</p>
+                        <strong>S/ 25.00</strong>
+                    </article>
+
+                    <article class="servicio-card">
+                        <div class="servicio-icono">〰</div>
+                        <h3>Ondulación + corte</h3>
+                        <p>Ondulación con corte personalizado.</p>
+                        <strong>S/ 80.00</strong>
+                    </article>
+
+                    <article class="servicio-card">
+                        <div class="servicio-icono">🎨</div>
+                        <h3>Tinte y platinados o blanco</h3>
+                        <p>Coloración y estilos personalizados.</p>
+                        <strong>S/ 100.00</strong>
+                    </article>
+
+                    <article class="servicio-card">
+                        <div class="servicio-icono">🌈</div>
+                        <h3>Tintes colores fantasías</h3>
+                        <p>Colores creativos y llamativos.</p>
+                        <strong>S/ 60.00</strong>
+                    </article>
+
+                    <article class="servicio-card">
+                        <div class="servicio-icono">♨</div>
+                        <h3>Alisado + corte</h3>
+                        <p>Alisado y corte para renovar tu imagen.</p>
+                        <strong>S/ 90.00</strong>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="reserva seccion" id="reservas">
+            <div class="contenedor reserva-contenido">
+                <div class="reserva-intro">
+                    <span class="etiqueta">RESERVA TU MOMENTO</span>
+                    <h2>AGENDA TU <span>PRÓXIMA CITA</span></h2>
+                    <p>
+                        Completa tus datos, selecciona uno o varios servicios
+                        y revisa el precio antes de enviar tu reserva.
+                    </p>
+
+                    <div class="reserva-nota">
+                        <span>✓</span>
+                        <p>El total se actualiza automáticamente al seleccionar servicios.</p>
+                    </div>
+                </div>
+
+                <form id="formularioReserva" class="formulario-reserva">
+
+                    <h3>Datos del cliente</h3>
+
+                    <div class="campo-formulario">
+                        <label for="nombre">Nombre completo</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Escribe tu nombre"
+                            required
+                            maxlength="80"
+                        >
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="telefono">Número de celular</label>
+                        <input
+                            type="tel"
+                            id="telefono"
+                            name="telefono"
+                            placeholder="Ejemplo: 987654321"
+                            required
+                            pattern="[0-9]{9}"
+                            maxlength="9"
+                        >
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label>Selecciona tus servicios</label>
+                        <p class="ayuda-campo">Puedes seleccionar uno, dos o varios servicios.</p>
+
+                        <div class="servicios-seleccion">
+
+                            <label class="servicio-checkbox">
+                                <input type="checkbox" name="servicios" value="Corte degradado">
+                                <span class="servicio-info">
+                                    <strong>Corte degradado</strong>
+                                    <span>S/ 25.00</span>
+                                </span>
+                            </label>
+
+                            <label class="servicio-checkbox">
+                                <input type="checkbox" name="servicios" value="Corte clásico">
+                                <span class="servicio-info">
+                                    <strong>Corte clásico</strong>
+                                    <span>S/ 20.00</span>
+                                </span>
+                            </label>
+
+                            <label class="servicio-checkbox">
+                                <input type="checkbox" name="servicios" value="Cejas">
+                                <span class="servicio-info">
+                                    <strong>Cejas</strong>
+                                    <span>S/ 3.00</span>
+                                </span>
+                            </label>
+
+                            <label class="servicio-checkbox">
+                                <input type="checkbox" name="servicios" value="Barba">
+                                <span class="servicio-info">
+                                    <strong>Barba</strong>
+                                    <span>S/ 10.00</span>
+                                </span>
+                            </label>
+
+                            <label class="servicio-checkbox">
+                                <input type="checkbox" name="servicios" value="Exfoliante + Black Mask">
+                                <span class="servicio-info">
+                                    <strong>Exfoliante + Black Mask</strong>
+                                    <span>S/ 25.00</span>
+                                </span>
+                            </label>
+
+                            <label class="servicio-checkbox">
+                                <input type="checkbox" name="servicios" value="Ondulación + corte">
+                                <span class="servicio-info">
+                                    <strong>Ondulación + corte</strong>
+                                    <span>S/ 80.00</span>
+                                </span>
+                            </label>
+
+                            <label class="servicio-checkbox">
+                                <input type="checkbox" name="servicios" value="Tinte y platinados o blanco">
+                                <span class="servicio-info">
+                                    <strong>Tinte y platinados o blanco</strong>
+                                    <span>S/ 100.00</span>
+                                </span>
+                            </label>
+
+                            <label class="servicio-checkbox">
+                                <input type="checkbox" name="servicios" value="Tintes colores fantasías">
+                                <span class="servicio-info">
+                                    <strong>Tintes colores fantasías</strong>
+                                    <span>S/ 60.00</span>
+                                </span>
+                            </label>
+
+                            <label class="servicio-checkbox">
+                                <input type="checkbox" name="servicios" value="Alisado + corte">
+                                <span class="servicio-info">
+                                    <strong>Alisado + corte</strong>
+                                    <span>S/ 90.00</span>
+                                </span>
+                            </label>
+
+                        </div>
+                    </div>
+
+                    <div class="resumen-precio">
+                        <h3>Resumen de tu reserva</h3>
+
+                        <ul id="listaServicios">
+                            <li>No has seleccionado servicios.</li>
+                        </ul>
+
+                        <div class="total-reserva">
+                            <span>Total a pagar:</span>
+                            <strong id="totalPrecio">S/ 0.00</strong>
+                        </div>
+                    </div>
+
+                    <div class="campos-fecha-hora">
+                        <div class="campo-formulario">
+                            <label for="fecha">Fecha de la cita</label>
+                            <input type="date" id="fecha" name="fecha" required>
+                        </div>
+
+                        <div class="campo-formulario">
+                            <label for="hora">Hora de la cita</label>
+                            <input type="time" id="hora" name="hora" required>
+                        </div>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="mensaje">Mensaje adicional (opcional)</label>
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="3"
+                            placeholder="¿Deseas indicarnos algo?"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="boton boton-rojo boton-reservar">
+                        Enviar reserva por WhatsApp
+                    </button>
+
+                    <p class="aviso-formulario">
+                        Tu reserva será enviada por WhatsApp para confirmar la disponibilidad.
+                    </p>
+
+                </form>
+            </div>
+        </section>
+
+        <section class="contacto seccion" id="contacto">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <span>ESTAMOS PARA ATENDERTE</span>
+                    <h2>CONTÁCTANOS</h2>
+                </div>
+
+                <div class="contacto-grid">
+                    <div class="contacto-card">
+                        <div class="contacto-icono">📱</div>
+                        <h3>Teléfono</h3>
+                        <p>927 415 808</p>
+                        <a href="tel:+51927415808">Llamar ahora</a>
+                    </div>
+
+                    <div class="contacto-card">
+                        <div class="contacto-icono">💬</div>
+                        <h3>WhatsApp</h3>
+                        <p>Atención y reservas</p>
+                        <button type="button" onclick="necesitoAyuda()">Escribir mensaje</button>
+                    </div>
+
+                    <div class="contacto-card">
+                        <div class="contacto-icono">📍</div>
+                        <h3>Ubicación</h3>
+                        <p>Visítanos en BARRIO FINO</p>
+                        <button type="button" onclick="verUbicacion()">Cómo llegar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor footer-contenido">
+            <a href="#inicio" class="marca">
+                <img src="img/logo.jpeg" alt="Logo BARRIO FINO">
+                <span>BARRIO <strong>FINO</strong></span>
+            </a>
+
+            <p>Tu estilo, nuestra pasión. Gracias por elegirnos.</p>
+
+            <p class="copyright">
+                © 2026 BARRIO FINO. Todos los derechos reservados.
+            </p>
+
+            <p class="creditos">Barbero: Gherald Gregory Vaca Davila</p>
+        </div>
+    </footer>
+
+    <a
+        href="https://wa.me/51927415808"
+        class="whatsapp-flotante"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp"
+    >
+        <span>☎</span>
+    </a>
+
+</body>
+</html>
